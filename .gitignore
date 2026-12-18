@@ -1,0 +1,7 @@
+.env
+.venv/
+.logfire/
+__pycache__/
+# Raw and processed documents
+DATA/
+processed_data/
